@@ -1,10 +1,10 @@
-# Openformer
+# Neurassemble
 
-**Openformer** is a Python library written in PyTorch for giving users fine-grained control over the transformer architecture of models. It is like assembly for transformers.
+**Neurassemble** is a Python library written in PyTorch for giving users fine-grained control over the transformer architecture of models. It is like assembly for transformers.
 
-An openformer transformer doesn't do any operations by itself (not until you use any pre-built macros). You have explicit instructions to carry out each operation, in any order or inclusion you prefer. This enables trivial access to the residual stream and the intermediary computations, making mechanistic interpretation much easier.
+A neurassemble transformer doesn't do any operations by itself (not until you use any pre-built macros). You have explicit instructions to carry out each operation, in any order or inclusion you prefer. This enables trivial access to the residual stream and the intermediary computations, making mechanistic interpretation much easier.
 
-Openformer was born when I noticed a striking similarity between the residual-stream view of transformers and the single-bus datapath processor architecture.
+Neurassemble was born when I noticed a striking similarity between the residual-stream view of transformers and the single-bus datapath processor architecture.
 
 <div style="display: flex; gap: 100px;">
 
@@ -19,14 +19,14 @@ Openformer was born when I noticed a striking similarity between the residual-st
 ### Installation
 
 ```bash
-pip install openformers
+pip install neurassemble
 ```
 
 ### Usage Example
 
 ```python
 from transformers import GPT2LMHeadModel
-from openformer.gpt2_like import Transformer, Config, load_weights_from_hf
+from neurassemble.gpt2_like import Transformer, Config, load_weights_from_hf
 import tiktoken
 import torch
 
@@ -73,7 +73,7 @@ with torch.no_grad():
 
 ## Documentation
 
-Openformer is built around fine-grained control over the transformer architecture components i.e. Multi-Head Attention, Multi-Layer Perceptron, Embeddings and Layer Normalization.
+Neurassemble is built around fine-grained control over the transformer architecture components i.e. Multi-Head Attention, Multi-Layer Perceptron, Embeddings and Layer Normalization.
 
 The intermediary computations are stored in "registers" which are a part of the model state. The model state also consists of the residual stream, which can be read from and written to at any instant.
 
@@ -183,4 +183,6 @@ Macros are ordinary methods that call instructions in a fixed order. They do not
 
 ## Architectures / Models supported
 
-The only architecture supported for now is a GPT-2-like architecture for now. Changes in the quantity of blocks, heads etc. is supported. Support for Llama-like architectures is planned.
+The only architecture supported for now is a GPT-2-like architecture for now. Changes in the quantity of blocks, heads etc. is supported. 
+
+Support for Llama-like architectures is planned.

@@ -1,7 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
 [project]
-name = "openformer"
+name = "neurassemble"
 version = "0.1.0"
-description = "Add your description here"
+description = "Like assembly for transformers"
 readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Sanyam Asthana" }]
+dependencies = ["torch>=2.0"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+hf = ["transformers", "tiktoken"]
+dev = ["pytest", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/Logitless-Labs/neurassemble"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/neurassemble"]
