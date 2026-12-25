@@ -10,7 +10,7 @@
 
 A neurassemble transformer doesn't do any operations by itself (not until you use any pre-built macros). You have explicit instructions to carry out each operation, in any order or inclusion you prefer. This enables trivial access to the residual stream and the intermediary computations, making mechanistic interpretation much easier.
 
-Neurassemble was born when I noticed a striking similarity between the residual-stream view of transformers and the single-bus datapath processor architecture.
+Neurassemble is inspired by the similarity between the residual-stream view of transformers and the single-bus datapath processor architecture.
 
 <div style="display: flex; gap: 100px;">
 
