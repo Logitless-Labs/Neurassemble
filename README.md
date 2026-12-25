@@ -14,9 +14,9 @@ Neurassemble is inspired by the similarity between the residual-stream view of t
 
 <div style="display: flex; gap: 100px;">
 
-<img alt="Anthropic's Residual Stream Architecture" src="assets/residual_stream_anthropic.png" width="250">
+<img alt="Anthropic's Residual Stream Architecture" src="https://raw.githubusercontent.com/Logitless-Labs/Neurassemble/main/assets/residual_stream_anthropic.png" width="250">
 
-<img alt="Single-bus Datapath Processor Architecture" src="assets/processor_arch.jpg" width="350">
+<img alt="Single-bus Datapath Processor Architecture" src="https://raw.githubusercontent.com/Logitless-Labs/Neurassemble/main/assets/processor_arch.jpg" width="350">
 
 </div>
 
