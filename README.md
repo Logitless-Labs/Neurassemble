@@ -1,4 +1,10 @@
-# Neurassemble
+<div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/logo_dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/logo.png">
+      <img alt="Project logo" src="./assets/logo.png" width="500">
+    </picture>
+</div>
 
 **Neurassemble** is a Python library written in PyTorch for giving users fine-grained control over the transformer architecture of models. It is like assembly for transformers.
 
